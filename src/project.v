@@ -5,7 +5,7 @@
 
 `default_nettype none
 
-module tt_um_demux_1a8 (
+module tt_um_demultiplexor_1a8 (
     input  wire [7:0] ui_in,    // Entradas dedicadas
     output wire [7:0] uo_out,   // Salidas dedicadas
     input  wire [7:0] uio_in,   // IOs: entrada
